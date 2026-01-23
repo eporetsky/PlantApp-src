@@ -1,0 +1,4 @@
+genome	species	acceession	source	version	original_file	primary_rule
+AtCol-0	Arabidopsis thaliana	-	Phytozome	Araport11	Athaliana_447_Araport11.protein_primaryTranscriptOnly.fa.gz	1
+CaET-39	Coffea arabica	ET-39	NCBI	v1	GCF_036785885.1_Coffea_Arabica_ET-39_HiFi_protein.faa.gz	2
+ZmB73	Zea mays	B73	Phytozome	v5.0.55	Zmays_833_Zm-B73-REFERENCE-NAM-5.0.55.protein_primaryTranscriptOnly.fa.gz	1
