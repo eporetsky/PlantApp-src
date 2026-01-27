@@ -1,0 +1,17 @@
+comparison_id	contrast_var	numerator	denominator	design	filters	min_count	alpha	lfc_threshold	fitType	write_all
+Col-0-Soil	tissue2	Root	Soil	tissue2	genotype=Col-0|Soil	0	0.05	1	parametric	no
+Col-0-Soil-Primary	tissue	Primary	Soil	tissue	genotype=Col-0|Soil;tissue=Soil|Primary	0	0.05	1	parametric	no
+Col-0-Soil-Crown	tissue	Crown	Soil	tissue	genotype=Col-0|Soil;tissue=Soil|Crown	0	0.05	1	parametric	no
+Col-0-Root-Crown	tissue	Crown	Primary	tissue	genotype=Col-0	0	0.05	1	parametric	no
+Col-0-bx	genotype2	bx	Col-0	tissue + genotype2	tissue!=Soil	0	0.05	1	parametric	no
+Primary-Col-0-bx	genotype2	bx	Col-0	genotype2	tissue=Primary	0	0.05	1	parametric	no
+Crown-Col-0-bx	genotype2	bx	Col-0	genotype2	tissue=Crown	0	0.05	1	parametric	no
+Col-0-bx1	genotype	bx1	Col-0	tissue + genotype	genotype=Col-0|bx1	0	0.05	1	parametric	no
+Col-0-bx2	genotype	bx2	Col-0	tissue + genotype	genotype=Col-0|bx2	0	0.05	1	parametric	no
+Col-0-bx6	genotype	bx6	Col-0	tissue + genotype	genotype=Col-0|bx6	0	0.05	1	parametric	no
+Primary-Col-0-bx1	genotype	bx1	Col-0	genotype	tissue=Primary;genotype=Col-0|bx1	0	0.05	1	parametric	no
+Primary-Col-0-bx2	genotype	bx2	Col-0	genotype	tissue=Primary;genotype=Col-0|bx2	0	0.05	1	parametric	no
+Primary-Col-0-bx6	genotype	bx6	Col-0	genotype	tissue=Primary;genotype=Col-0|bx6	0	0.05	1	parametric	no
+Crown-Col-0-bx1	genotype	bx1	Col-0	genotype	tissue=Crown;genotype=Col-0|bx1	0	0.05	1	parametric	no
+Crown-Col-0-bx2	genotype	bx2	Col-0	genotype	tissue=Crown;genotype=Col-0|bx2	0	0.05	1	parametric	no
+Crown-Col-0-bx6	genotype	bx6	Col-0	genotype	tissue=Crown;genotype=Col-0|bx6	0	0.05	1	parametric	no
